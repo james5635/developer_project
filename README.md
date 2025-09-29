@@ -1,5 +1,5 @@
-# cpp_project
-A collection of applications implemented in c++
+A collection of basic projects for developer
+
 - [x] Task Tracker
 - [x] GitHub User Activity
 - [x] Expense Tracker
